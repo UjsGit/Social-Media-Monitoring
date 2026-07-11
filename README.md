@@ -4,7 +4,7 @@ Welcome to the frontend repository for the OSINT Monitoring Dashboard. This appl
 
 ## 🚀 Current Status: Frontend Mock Phase
 
-**ATTENTION TEAM:** 
+**ATTENTION:** 
 The UI components and layouts are fully built, but **the data currently displayed in the application is MOCK DATA generated locally.** 
 
 Real backend API integration is **pending**.
