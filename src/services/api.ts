@@ -3,7 +3,7 @@
  * based on the NEXT_PUBLIC_USE_MOCK_DATA environment variable.
  */
 
-const USE_MOCK = process.env.NEXT_PUBLIC_USE_MOCK_DATA === 'true';
+const USE_MOCK = process.env.NEXT_PUBLIC_USE_MOCK_DATA !== 'false';
 
 // Helper to simulate network delay for mock responses
 export const simulateNetworkDelay = async <T>(data: T, delay = 800): Promise<T> => {
